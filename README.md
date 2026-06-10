@@ -9,8 +9,7 @@
 <br/>
 
 [![Email](https://img.shields.io/badge/surya26me%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surya26me@gmail.com)
-[![LinkedIn](https://img.shields.io/ba)](https://www.linkedin.com/in/deva-surya-aa923a279/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devasurya-26/Devasurya-26)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deva-surya-aa923a279/)[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Devasurya-26/Devasurya-26)
 [![Phone](https://img.shields.io/badge/8610637783-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:8610637783)
 
 </div>
